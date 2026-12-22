@@ -1,6 +1,6 @@
 # pedaalemmer.github.io
 
-The public website of Lazy Pharaoh and Mosaic Blast, served by GitHub Pages at
+The public website of Lazy Pharaoh and Mosaic Blast: Egypt, served by GitHub Pages at
 <https://pedaalemmer.github.io/>. Plain HTML, no build step: push to `main` and it is live within a minute.
 
 | Page | English | Dutch |
@@ -13,10 +13,10 @@ The public website of Lazy Pharaoh and Mosaic Blast, served by GitHub Pages at
 
 ## Fill in before the store listings
 
-Search all files for these placeholders and replace them:
-
-- `[CONTACT E-MAIL]`: the public contact address.
-- `[KVK NUMBER]`: the KvK number of the eenmanszaak.
+- The contact address is lazypharao@gmail.com.
+- The KvK number: the three makers are registering Lazy Pharaoh at the KvK. Once it has a number, add it to the
+  "Who is responsible" part of `privacy.html` and `nl/privacy.html` (a comment shows where) and to the footer of
+  every page, and change the date at the top of both privacy pages.
 - `app-ads.txt`: the line from AdMob, without the `#` in front.
 
 ## Keep in step with the game
